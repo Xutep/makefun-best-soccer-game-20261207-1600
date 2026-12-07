@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Cup — Seagulls vs Foxes</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #141829;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    max-width: 96vw;
+    max-height: 92vh;
+    width: auto;
+    height: auto;
+    background: #2b2f45;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  }
+  p {
+    color: #8a93ad;
+    font-size: 13px;
+    margin: 10px 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <p>Harbor Cup — an original 2D soccer game. No network requests, no tracking.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
